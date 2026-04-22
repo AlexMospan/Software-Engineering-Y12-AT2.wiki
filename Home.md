@@ -10,7 +10,7 @@ Build a Progressive Web Application (PWA) for a 'client' with the following requ
 * Visitors that are not logged in, cannot post reviews
 * Reviews should include a title, review date, name of user reviewing, rating, and review text
 
-* An IPO Chart, Storyboard, Data dictionary, and UML Diagram
+* Have an IPO Chart, Storyboard, Data dictionary, and UML Diagram
 * User creation, user authentication, and authorization
 * Utilise SQL to create, read, update and delete data
 * Use secure methodologies, these include using appropriate password hashing, authorisation on functions/pages for users, and blocking Cross Site-Scripting (XSS)
