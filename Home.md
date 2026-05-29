@@ -8,7 +8,7 @@ Build a Progressive Web Application (PWA) for a 'client' with the following requ
 * Create a game review app
 * Visitors can view current review, view a complete list of the games, register new user accounts, login, and post their own reviews
 * Visitors that are not logged in, cannot post reviews
-* Reviews should include a title, review date, name of user reviewing, rating, and review text
+* Reviews should include a title, review date, name of user reviewing, rating, review text and hours of spend on the product
 
 * Have an IPO Chart, Storyboard, Data dictionary, and UML Diagram
 * User creation, user authentication, and authorization
