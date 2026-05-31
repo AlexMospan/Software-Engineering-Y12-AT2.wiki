@@ -19,7 +19,6 @@ Tracks the games catalog available for users to select, view, and review.
 | `id` | INTEGER | PRIMARY KEY, AUTOINCREMENT | Internal system primary key identifying each specific row. |
 | `game_id` | INTEGER | NOT NULL | Global index/catalog tracking ID used for external asset or API referencing. |
 | `Title` | TEXT | NOT NULL | The official display name of the video game (e.g., "Elden Ring"). |
-| `Genre` | TEXT | NOT NULL | The primary taxonomy/gameplay style tag assigned to the game (e.g., "RPG"). |
 
 ---
 
